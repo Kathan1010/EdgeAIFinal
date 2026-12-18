@@ -79,3 +79,17 @@ At the end of a real circle the model said tilt 0.76 and 0.82, just over the thr
 blocked it; our fix let it through. Do not disturb went ON. At 223.7 s the owner really tilted to switch it on, which
 switched it OFF instead. The ring at 278.5 s would then have disturbed an owner who had asked for quiet. The hub's reply
 tells the owner the state after every tilt, so they can notice and undo it.
+
+## 4. Domain shift: the kit's demo models at our door
+
+The demo models in the kit's sketch were trained at another door. We read their weights from the kit's header files and
+ran them on the twin with the kit's settings. (The same reader, given our headers, reproduces all 44 board detections.)
+
+| Day 1 | Words right | Words never said | Gestures right | Correct / wrong actions |
+|---|---|---|---|---|
+| First 60 s, demo models | 0 of 3 | 5 | 5 of 5 | 6 / 1 of 7 |
+| First 60 s, our models | 2 of 3 | 2 | 5 of 5 | 7 / 0 of 7 |
+| Full day, demo models | 2 of 15 | 14 | 22 of 27 | 25 / 7 of 39 |
+| Full day, our models | 11 of 15 | 5 | 21 of 27 | 27 / 3 of 39 |
+
+The sound suffers and the motion does not: our door's hum, whine and noise differ from the demo door's.
