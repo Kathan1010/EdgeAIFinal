@@ -1,0 +1,10 @@
+# recreated by: python door_scene.py --team 19 --day N
+scene_*.npz
+# recreated by tune_tools.py
+tune_cache_*.npz
+__pycache__/
+.ipynb_checkpoints/
+*.bak
+# not ours to publish: class list and the instructor's brief
+TEAMS.csv
+Edge_AI_Course_Project_Brief.pdf

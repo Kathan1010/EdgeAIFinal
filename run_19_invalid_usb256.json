@@ -1,0 +1,62 @@
+{
+ "team": 19,
+ "day": 1,
+ "tag": "baseline",
+ "note": "qat8 word + qat8 gesture, flash, kernel c, default settings",
+ "source": "board",
+ "valid": false,
+ "problems": [
+  "the board sent nothing for 30 s",
+  "no summary from the board (it reset, or the stream was cut)"
+ ],
+ "hub_problems": [],
+ "created": "2026-12-18T10:04:19",
+ "kit": "2026-12-02",
+ "scene": {
+  "file": "scene_19.npz",
+  "sha256_12": "2f114c4f45d9"
+ },
+ "info": {
+  "word_model": "qat8",
+  "word_type": "int8",
+  "word_bits": 8,
+  "word_bytes": 43416,
+  "word_place": "flash",
+  "word_kernel": "c",
+  "gesture_model": "qat8",
+  "gesture_type": "int8",
+  "gesture_bits": 8,
+  "gesture_bytes": 41048,
+  "gesture_place": "flash",
+  "gesture_kernel": "c",
+  "espnn": "yes",
+  "cpu_mhz": 240,
+  "sram_free": 328036,
+  "sram_largest": 270324,
+  "psram_size": 8388608,
+  "psram_free": 8115756,
+  "word_hop": 10,
+  "word_thr": "0.800",
+  "word_need": 2,
+  "word_cool": "1.00",
+  "gest_hop": 10,
+  "gest_thr": "0.800",
+  "gest_need": 2,
+  "gest_cool": "2.00",
+  "awake": "6.00"
+ },
+ "settings": "SETTINGS word_hop=10 word_thr=0.800 word_need=2 word_cool=1.00 gest_hop=10 gest_thr=0.800 gest_need=2 gest_cool=2.00 awake=6.00",
+ "speed": 1.0,
+ "seconds": 300.0,
+ "events": [],
+ "actions": [],
+ "hub_replies": [],
+ "summary": {},
+ "laptop": {
+  "bytes_sent": 1019034,
+  "wall_s": 30.06,
+  "late_max_s": 0.0,
+  "frames_dropped_from_board": 0,
+  "resyncs": 0
+ }
+}
