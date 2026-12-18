@@ -11,8 +11,10 @@ How to run an unseen day at the door end to end, on Windows, with our board, our
 
 ```
 python board_link.py --port COM10 info
-python board_check.py --port COM10 --stress 2
+python board_check.py --port COM10 --team 19 --stress 2
 ```
+
+The stress check plays two full days (over 10 minutes): run it the day before, not just before the demo.
 
 `info` should show `word_model=qat8 gesture_model=qat8 espnn=yes tilt_free=1 word_hop=5 gest_thr=0.700 gest_cool=3.00`.
 
